@@ -158,3 +158,6 @@ Feel free to fork the repository and contribute via pull requests. Ensure change
 This project is licensed under the MIT License. See `LICENSE` for details.
 
 ---
+## Security
+
+See [`SECURITY.md`](SECURITY.md) for supported versions and private vulnerability reporting. Do not open public issues for vulnerabilities.
