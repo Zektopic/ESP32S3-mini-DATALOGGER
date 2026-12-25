@@ -1,0 +1,20 @@
+(version 1)
+
+# 230 V mains. Figures follow the PCB rules guide: 8 mm to everything a person can touch, 3.2 mm between live and neutral.
+(rule "Mains to low voltage"
+	(constraint clearance (min 8mm))
+	(condition "(A.NetClass == 'Mains L' || A.NetClass == 'Mains N' || A.NetClass == 'Mains bleeder') && !(B.NetClass == 'Mains L' || B.NetClass == 'Mains N' || B.NetClass == 'Mains bleeder')"))
+(rule "Live to neutral"
+	(constraint clearance (min 3.2mm))
+	(condition "A.NetClass == 'Mains L' && B.NetClass == 'Mains N'"))
+(rule "Mains copper to board edge"
+	(constraint edge_clearance (min 5mm))
+	(condition "A.NetClass == 'Mains L' || A.NetClass == 'Mains N' || A.NetClass == 'Mains bleeder'"))
+
+# Isolated CAN port. The pins of the converter PS501 sit 2.54 mm apart, so the rule can't hold beside them.
+(rule "CAN 1 isolation"
+	(constraint clearance (min 6mm))
+	(condition "A.NetClass == 'Isolated CAN' && B.NetClass != 'Isolated CAN'"))
+(rule "CAN 1 isolation beside PS501"
+	(constraint clearance (min 1mm))
+	(condition "A.NetClass == 'Isolated CAN' && B.NetClass != 'Isolated CAN' && (A.intersectsArea('PS501 pins') || B.intersectsArea('PS501 pins'))"))
