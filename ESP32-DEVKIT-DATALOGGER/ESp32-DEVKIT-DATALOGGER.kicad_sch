@@ -1,71 +1,138 @@
 (kicad_sch
-	(version 20231120)
+	(version 20260306)
 	(generator "eeschema")
-	(generator_version "8.0")
-	(uuid "1d271606-59a8-485d-8d5a-e30c5f05f5f7")
+	(generator_version "10.0")
+	(uuid "b737e0e1-59c2-55ae-a514-139d1ee40e8f")
 	(paper "A4")
+	(title_block
+		(title "ESP32 Datalogger")
+		(date "2026-12-25")
+		(rev "2.0")
+		(company "Zektopic")
+		(comment 1 "Contains 230 V mains: have a qualified person check it before powering")
+	)
 	(lib_symbols)
-	(sheet
-		(at 124.46 74.93)
-		(size 52.07 36.83)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "12b375e4-6ffb-4b6e-8888-7c1e6d16a0c9")
-		(property "Sheetname" "esp32-module"
-			(at 124.46 74.2184 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
+	(text "Three RS-485 ports, one isolated and one plain CAN port, microSD, I2C sockets, 230 V mains or 5 V DC in"
+		(exclude_from_sim no)
+		(at 20 21 0)
+		(effects
+			(font
+				(size 1.8 1.8)
 			)
+			(justify left top)
 		)
-		(property "Sheetfile" "wireless_module.kicad_sch"
-			(at 124.46 112.3446 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
+		(uuid "0773936b-6ac4-5c42-95b7-1d1b0e4c7003")
+	)
+	(text "ESP32 Datalogger"
+		(exclude_from_sim no)
+		(at 20 14 0)
+		(effects
+			(font
+				(size 3 3)
+				(bold yes)
 			)
+			(justify left top)
 		)
-		(instances
-			(project "ESp32-DEVKIT-DATALOGGER"
-				(path "/1d271606-59a8-485d-8d5a-e30c5f05f5f7"
-					(page "2")
-				)
+		(uuid "17554427-504a-5d33-b45a-16f6b02a71b3")
+	)
+	(text "ESP32-WROOM-32E\nmicroSD, I2C sockets\nprogramming and GPIO headers"
+		(exclude_from_sim no)
+		(at 29.4 44.1 0)
+		(effects
+			(font
+				(size 1.6 1.6)
 			)
+			(justify left top)
 		)
+		(uuid "1edd3669-09a4-5070-b3c1-9cb7d9b3120d")
+	)
+	(text "CAN 1: ISO1050, isolated, RJ45\nCAN 2: TJA1051T/3, 3-pin header\nswitchable termination"
+		(exclude_from_sim no)
+		(at 181.8 44.1 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "6ec20326-dd9e-57eb-9a5c-9b33dafc00c0")
+	)
+	(text "3 x THVD1410\nRJ45 and 3-pin header per channel\nswitchable termination"
+		(exclude_from_sim no)
+		(at 105.6 44.1 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "7d30f131-5dcb-5c09-a4ee-7aac6f716ad8")
+	)
+	(text "230 V AC in: HLK-5M05\n5 V DC in: electronic fuse\nLM66100 ideal diodes join them\n3.3 V and isolated 5 V"
+		(exclude_from_sim no)
+		(at 29.4 107.6 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+			)
+			(justify left top)
+		)
+		(uuid "8914c19f-eb9a-551c-af06-cb2b5219842c")
+	)
+	(text "The power sheet carries live mains. A qualified person must check the mains part\nof the board before it is built into a case or powered from the mains.\nFor programming and testing, unplug the mains and use the DC jack.\n\nThis board has never been built or measured."
+		(exclude_from_sim no)
+		(at 101.6 110 0)
+		(effects
+			(font
+				(size 1.8 1.8)
+			)
+			(justify left top)
+		)
+		(uuid "af41e133-c321-5a75-a7a1-0a51b79bc842")
+	)
+	(text "WARNING: 230 V MAINS"
+		(exclude_from_sim no)
+		(at 101.6 101.6 0)
+		(effects
+			(font
+				(size 4 4)
+				(bold yes)
+				(color 200 0 0 1)
+			)
+			(justify left top)
+		)
+		(uuid "b5f5788a-a114-51fc-b869-03483a0f0a95")
 	)
 	(sheet
-		(at 54.61 93.98)
-		(size 44.45 26.67)
-		(fields_autoplaced yes)
+		(at 177.8 38.1)
+		(size 60.96 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(stroke
-			(width 0.1524)
+			(width 0.2)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 245 248 255 1)
 		)
-		(uuid "5019f95d-4aad-4122-b69c-c63dd8fb4240")
-		(property "Sheetname" "CAN_module"
-			(at 54.61 93.2684 0)
+		(uuid "0a513119-7e62-58b4-a072-c60df4b17b6f")
+		(property "Sheetname" "CAN"
+			(at 177.8 36.6 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 2 2)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "can_module.kicad_sch"
-			(at 54.61 121.2346 0)
+			(at 177.8 77.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -75,73 +142,42 @@
 		)
 		(instances
 			(project "ESp32-DEVKIT-DATALOGGER"
-				(path "/1d271606-59a8-485d-8d5a-e30c5f05f5f7"
+				(path "/b737e0e1-59c2-55ae-a514-139d1ee40e8f"
 					(page "4")
 				)
 			)
 		)
 	)
 	(sheet
-		(at 57.15 34.29)
-		(size 39.37 27.94)
-		(fields_autoplaced yes)
+		(at 25.4 101.6)
+		(size 60.96 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
 		(stroke
-			(width 0.1524)
+			(width 0.2)
 			(type solid)
 		)
 		(fill
-			(color 0 0 0 0.0000)
+			(color 245 248 255 1)
 		)
-		(uuid "6a73b4a9-476d-4e91-be55-5f034211979a")
-		(property "Sheetname" "rs485_module"
-			(at 57.15 33.5784 0)
+		(uuid "381c6c90-a553-5e94-a495-339df00a270b")
+		(property "Sheetname" "Power"
+			(at 25.4 100.1 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "rs485module.kicad_sch"
-			(at 57.15 62.8146 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(instances
-			(project "ESp32-DEVKIT-DATALOGGER"
-				(path "/1d271606-59a8-485d-8d5a-e30c5f05f5f7"
-					(page "3")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 152.4 35.56)
-		(size 41.91 25.4)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0.0000)
-		)
-		(uuid "6ff550de-8340-4224-a8d6-1bad48aebde4")
-		(property "Sheetname" "power_module"
-			(at 152.4 34.8484 0)
-			(effects
-				(font
-					(size 1.27 1.27)
+					(size 2 2)
 				)
 				(justify left bottom)
 			)
 		)
 		(property "Sheetfile" "power_module.kicad_sch"
-			(at 152.4 61.5446 0)
+			(at 25.4 141.2 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -149,19 +185,100 @@
 				(justify left top)
 			)
 		)
-		(property "Field2" ""
-			(at 152.4 35.56 0)
+		(instances
+			(project "ESp32-DEVKIT-DATALOGGER"
+				(path "/b737e0e1-59c2-55ae-a514-139d1ee40e8f"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 38.1)
+		(size 60.96 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "3e29d71f-72f6-5f7f-b261-dc878f4a92d6")
+		(property "Sheetname" "ESP32"
+			(at 25.4 36.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "wireless_module.kicad_sch"
+			(at 25.4 77.7 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(hide yes)
+				(justify left top)
 			)
 		)
 		(instances
 			(project "ESp32-DEVKIT-DATALOGGER"
-				(path "/1d271606-59a8-485d-8d5a-e30c5f05f5f7"
-					(page "5")
+				(path "/b737e0e1-59c2-55ae-a514-139d1ee40e8f"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 101.6 38.1)
+		(size 60.96 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill
+			(color 245 248 255 1)
+		)
+		(uuid "e72d40ba-356b-530b-a0a9-6ac6a0e7ebd2")
+		(property "Sheetname" "RS-485"
+			(at 101.6 36.6 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 2 2)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "rs485module.kicad_sch"
+			(at 101.6 77.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESp32-DEVKIT-DATALOGGER"
+				(path "/b737e0e1-59c2-55ae-a514-139d1ee40e8f"
+					(page "3")
 				)
 			)
 		)
