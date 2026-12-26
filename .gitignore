@@ -39,3 +39,7 @@ Desktop.ini
 !.env.example
 *.pem
 *.key
+
+# Case generator output
+enclosure/source/out/
+__pycache__/

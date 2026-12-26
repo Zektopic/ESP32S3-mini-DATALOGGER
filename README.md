@@ -256,7 +256,21 @@ Every module pin and header label was also compared with the module's pin table 
 
 ## Enclosures
 
-Printable cases for all three boards are in progress and will be added here with pictures. The measurements they are built on are in [`docs/mechanical.md`](docs/mechanical.md).
+A 3D printable case fits all three boards, with a closed-off 230 V end of its own. It measures 151 x 107 x 33 mm.
+
+| | |
+| :-: | :-: |
+| <img src="docs/images/case-closed.png" width="430" alt="Case, closed"> | <img src="docs/images/case-open.png" width="430" alt="Case, taken apart"> |
+| <img src="docs/images/case-lid.png" width="430" alt="Lid from above"> | <img src="docs/images/case-base.png" width="430" alt="Board in the base"> |
+
+- **230 V end:** cable gland, separate wiring space, a wall along the isolation gap, no openings
+- **From outside:** all RJ45 and 3-pin ports, DC jack, microSD card, RESET, BOOT and the power light
+- **Header cover:** one screw gives access to the GPIO, programming and sensor headers
+
+STL and STEP files, print settings, the parts to buy and the assembly steps are in [`enclosure/`](enclosure/README.md).
+
+> [!CAUTION]
+> The case has never been printed. A qualified person must check it, with the board in it, before the mains is connected.
 
 ## Repository layout
 
@@ -269,6 +283,7 @@ Printable cases for all three boards are in progress and will be added here with
 │   ├── fab/           gerbers, parts list, positions, PDFs, STEP model
 │   └── Components/    libraries of the first version, no longer used
 ├── docs/              pictures and mechanical data
+├── enclosure/         printable case: STL, STEP and the source
 └── SECURITY.md        safety notes and how to report a problem
 ```
 
