@@ -79,7 +79,25 @@ On the computer, for each of the three boards, with `source/check.py`:
 - A stiff 0.8 mm wire pushed in from any side, in a 0.25 mm grid and with the header cover off,
   can't reach the 230 V side.
 - 8 mm or more from every live part to each screw, and to the outside along the joint.
-- Screws and inserts are 15 mm or more from the antenna.
+- The nearest screw hole is 15 mm from the antenna, measured to its centre. The metal insert in it comes to about 13 mm.
+
+## FreeCAD
+
+| Board | Project |
+| :-- | :-- |
+| ESP32 | [`freecad/datalogger-case-esp32.FCStd`](freecad/datalogger-case-esp32.FCStd) |
+| ESP32-S3 | [`freecad/datalogger-case-esp32-s3.FCStd`](freecad/datalogger-case-esp32-s3.FCStd) |
+| ESP32-S3-MINI | [`freecad/datalogger-case-esp32-s3-mini.FCStd`](freecad/datalogger-case-esp32-s3-mini.FCStd) |
+
+The case and the board are separate, coloured parts in it. They are plain solids without a history of steps, so you can measure, cut and add to them, but not change a number and rebuild. For that, use the script.
+
+Checked in FreeCAD 1.1.3, apart from the script's own checks: every part is one closed solid, no part of the case touches the board, the screw holes line up, and full-size RJ45, DC and 3-pin plugs, the card and the cable gland all fit. FreeCAD and CadQuery use the same geometry engine, so this does not replace a test print. Nothing has been printed yet. With the gland fitted and the header cover off, a 0.8 mm wire pushed in from outside gets no closer than about 7 mm to a 230 V part.
+
+![ESP32 case in FreeCAD](../docs/images/case-freecad-esp32.png)
+
+![ESP32-S3 case in FreeCAD](../docs/images/case-freecad-esp32-s3.png)
+
+![ESP32-S3-MINI case in FreeCAD](../docs/images/case-freecad-esp32-s3-mini.png)
 
 ## What was not checked
 
