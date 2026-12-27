@@ -267,7 +267,7 @@ A 3D printable case fits all three boards, with a closed-off 230 V end of its ow
 - **From outside:** all RJ45 and 3-pin ports, DC jack, microSD card, RESET, BOOT and the power light
 - **Header cover:** one screw gives access to the GPIO, programming and sensor headers
 
-STL and STEP files, print settings, the parts to buy and the assembly steps are in [`enclosure/`](enclosure/README.md).
+STL, STEP and [FreeCAD](enclosure/freecad) files, print settings, the parts to buy and the assembly steps are in [`enclosure/`](enclosure/README.md).
 
 > [!CAUTION]
 > The case has never been printed. A qualified person must check it, with the board in it, before the mains is connected.
@@ -283,7 +283,7 @@ STL and STEP files, print settings, the parts to buy and the assembly steps are 
 │   ├── fab/           gerbers, parts list, positions, PDFs, STEP model
 │   └── Components/    libraries of the first version, no longer used
 ├── docs/              pictures and mechanical data
-├── enclosure/         printable case: STL, STEP and the source
+├── enclosure/         printable case: STL, STEP, FreeCAD and the source
 └── SECURITY.md        safety notes and how to report a problem
 ```
 
